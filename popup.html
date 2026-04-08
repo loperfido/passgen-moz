@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body {
+      width: 350px;
+      padding: 15px;
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+    }
+    h1 {
+      font-size: 18px;
+      margin-top: 0;
+      color: #333;
+    }
+    .password-display {
+      background-color: white;
+      border: 2px solid #4CAF50;
+      padding: 12px;
+      border-radius: 5px;
+      font-size: 14px;
+      word-break: break-all;
+      margin-bottom: 15px;
+      font-family: monospace;
+      min-height: 40px;
+      display: flex;
+      align-items: center;
+    }
+    .controls {
+      margin-bottom: 15px;
+    }
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 13px;
+      color: #555;
+    }
+    input[type="number"] {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      box-sizing: border-box;
+    }
+    .checkboxes {
+      margin-bottom: 15px;
+    }
+    .checkbox-item {
+      margin-bottom: 8px;
+    }
+    input[type="checkbox"] {
+      margin-right: 8px;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 8px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: bold;
+    }
+    #generateBtn {
+      background-color: #4CAF50;
+      color: white;
+    }
+    #generateBtn:hover {
+      background-color: #45a049;
+    }
+    #copyBtn {
+      background-color: #2196F3;
+      color: white;
+    }
+    #copyBtn:hover {
+      background-color: #0b7dda;
+    }
+    .feedback {
+      font-size: 12px;
+      color: #4CAF50;
+      text-align: center;
+      min-height: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>🔐 Password Generator</h1>
+  
+  <div class="password-display" id="passwordDisplay">
+    Clicca per generare
+  </div>
+
+  <div class="controls">
+    <label for="length">Lunghezza password:</label>
+    <input type="number" id="length" min="8" max="64" value="16">
+  </div>
+
+  <div class="checkboxes">
+    <div class="checkbox-item">
+      <input type="checkbox" id="uppercase" checked>
+      <label for="uppercase" style="display: inline;">Maiuscole (A-Z)</label>
+    </div>
+    <div class="checkbox-item">
+      <input type="checkbox" id="lowercase" checked>
+      <label for="lowercase" style="display: inline;">Minuscole (a-z)</label>
+    </div>
+    <div class="checkbox-item">
+      <input type="checkbox" id="numbers" checked>
+      <label for="numbers" style="display: inline;">Numeri (0-9)</label>
+    </div>
+    <div class="checkbox-item">
+      <input type="checkbox" id="symbols" checked>
+      <label for="symbols" style="display: inline;">Simboli (!@#$%^&*)</label>
+    </div>
+  </div>
+
+  <button id="generateBtn">Genera Password</button>
+  <button id="copyBtn">Copia negli Appunti</button>
+  
+  <div class="feedback" id="feedback"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
